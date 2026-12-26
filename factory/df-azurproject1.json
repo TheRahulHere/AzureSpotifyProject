@@ -1,0 +1,16 @@
+{
+	"name": "df-azurproject1",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "279ae787-9529-4022-930f-e63c0f56de5b",
+		"tenantId": "c5511047-c309-4d6f-9bb7-bf629772cb8c"
+	}
+}
